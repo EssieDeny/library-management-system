@@ -1,0 +1,112 @@
+#root {
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  color: #263238;
+}
+
+main {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+h1 {
+  color: #17365d;
+  font-size: 2rem;
+  margin-bottom: 28px;
+}
+
+input,
+select {
+  padding: 12px 14px;
+  border: 1px solid #ccd3dc;
+  border-radius: 8px;
+  font-size: 15px;
+  background: white;
+  margin: 8px 12px 20px 0;
+}
+
+input {
+  width: min(100%, 380px);
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid #4b83c3;
+  border-color: #4b83c3;
+}
+
+label {
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  margin-top: 24px;
+}
+
+.book-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #e1e6ed;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.09);
+}
+
+.book-card h3 {
+  color: #17365d;
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+
+.book-card p {
+  color: #586575;
+  line-height: 1.5;
+}
+
+.book-card a,
+main > a {
+  display: inline-block;
+  color: #2463a6;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.book-card a:hover,
+main > a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 24px 0;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  input,
+  select {
+    width: 100%;
+  }
+}
