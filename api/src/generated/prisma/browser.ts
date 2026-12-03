@@ -37,3 +37,18 @@ export type Book = Prisma.BookModel
  * 
  */
 export type Review = Prisma.ReviewModel
+/**
+ * Model BorrowRequest
+ * 
+ */
+export type BorrowRequest = Prisma.BorrowRequestModel
+/**
+ * Model Space
+ * 
+ */
+export type Space = Prisma.SpaceModel
+/**
+ * Model Booking
+ * 
+ */
+export type Booking = Prisma.BookingModel
